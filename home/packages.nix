@@ -23,6 +23,5 @@
     # Media and metadata
     exiftool
     ffmpeg
-    yt-dlp
   ];
 }

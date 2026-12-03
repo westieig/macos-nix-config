@@ -27,8 +27,6 @@
       "spotifast"
       "zapfast"
       "utm"
-      "helium-browser"
-      "roblox"
     ];
 
     brews = [

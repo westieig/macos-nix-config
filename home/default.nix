@@ -13,7 +13,7 @@
     ./tools/bat.nix
     ./tools/git.nix
     ./tools/nvim.nix
-    ./tools/ollama.nix
+    ./tools/ytdlp.nix
     ./tools/zoxide.nix
   ];
 

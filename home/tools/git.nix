@@ -1,4 +1,4 @@
-_: {
+{
   programs.git = {
     enable = true;
 
@@ -9,19 +9,17 @@ _: {
     settings = {
       user = {
         name = "westie";
-        email = "westie.dev@proton.me";
+        email = "298401656+westie-btw@users.noreply.github.com";
       };
 
-      github.user = "dev-westie";
+      github.user = "westie-btw";
 
       init.defaultBranch = "main";
 
       core.editor = "nvim";
 
-      # `git pull` replays local commits instead of merge-committing.
       pull.rebase = true;
 
-      # `git push` on a new branch works without --set-upstream.
       push.autoSetupRemote = true;
     };
   };
