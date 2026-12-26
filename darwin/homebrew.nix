@@ -1,12 +1,6 @@
 { primaryUser, ... }:
 {
-  nix-homebrew = {
-    enable = true;
-    user = primaryUser;
-    autoMigrate = true;
-  };
-
-  homebrew = {
+  homebrew = { #manualy install homebrew
     enable = true;
 
     onActivation = {
@@ -19,25 +13,25 @@
       "maccy"
       "protonvpn"
       "raycast"
-      "legcord"
       "shottr"
       "iina"
       "librewolf"
-      "photocraft"
       "spotifast"
       "zapfast"
       "utm"
+      "serein"
     ];
 
     brews = [
       "mole"
       "opencode"
-      "rustup"
-      # "ghidra"
+      #"rustup"
+      #"ghidra"
     ];
 
     taps = map (name: { inherit name; trusted = true; }) [
       "crmne/tap"
+      "ViceVerse-cz/homebrew-serein"
     ];
   };
 }

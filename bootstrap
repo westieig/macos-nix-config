@@ -13,7 +13,7 @@ fi
 echo "==> Checking for Full Disk Access..."
 if ! sqlite3 "/Library/Application Support/com.apple.TCC/TCC.db" "SELECT 1;" &>/dev/null; then
   echo "!! Full Disk Access not detected for terminal."
-  echo "   Enable it in System Settings then re-run this script."
+  echo "   Enable full disk Access
   exit 1
 fi
 

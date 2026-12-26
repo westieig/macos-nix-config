@@ -5,12 +5,6 @@
     gh
     just
 
-    # Editor
-    neovim
-    lazygit
-    nodejs
-    tree-sitter
-
     # Terminal utilities
     fd
     ripgrep
@@ -19,6 +13,7 @@
     # Languages and toolchains
     cmake
     python3
+    uv
 
     # Media and metadata
     exiftool

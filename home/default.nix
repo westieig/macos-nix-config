@@ -4,17 +4,8 @@
     # Core
     ./packages.nix
     ./shell.nix
-
-    # Apps
-    ./apps/kitty.nix
-
-    # Tools
-    ./tools/aria2.nix
-    ./tools/bat.nix
-    ./tools/git.nix
-    ./tools/nvim.nix
-    ./tools/ytdlp.nix
-    ./tools/zoxide.nix
+    # Configurations
+    ./programs/git.nix
   ];
 
   home = {
@@ -25,7 +16,7 @@
   };
 
   home.sessionVariables = {
-    EDITOR = "nvim";
-    VISUAL = "nvim";
+    EDITOR = "zed";
+    VISUAL = "zed";
   };
 }
