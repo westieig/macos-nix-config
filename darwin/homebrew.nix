@@ -1,6 +1,13 @@
 { primaryUser, ... }:
 {
-  homebrew = { #manualy install homebrew
+  # nix-homebrew installs and pins Homebrew itself, migrating the existing install
+  nix-homebrew = {
+    enable = true;
+    autoMigrate = true;
+    user = primaryUser;
+  };
+
+  homebrew = {
     enable = true;
 
     onActivation = {
@@ -20,6 +27,7 @@
       "zapfast"
       "utm"
       "serein"
+      "zed"
     ];
 
     brews = [

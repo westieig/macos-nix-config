@@ -19,7 +19,6 @@
     backupFileExtension = "backup";
     users.${primaryUser}.imports = [
       ../home
-      inputs.nixvim.homeModules.nixvim
     ];
     extraSpecialArgs = { inherit primaryUser; };
   };

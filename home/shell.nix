@@ -14,9 +14,9 @@
   };
 
   programs = {
-  fzf.enable = true;
-  eza.enable = true;
-  bat.enable = true;
-  zoxide.enable = true;
+    fzf.enable = true;
+    eza.enable = true;
+    bat.enable = true;
+    zoxide.enable = true;
   };
 }
