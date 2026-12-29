@@ -1,6 +1,5 @@
 { primaryUser, ... }:
 {
-  # nix-homebrew installs and pins Homebrew itself, migrating the existing install
   nix-homebrew = {
     enable = true;
     autoMigrate = true;
@@ -22,12 +21,15 @@
       "raycast"
       "shottr"
       "iina"
-      "librewolf"
+      "keka"
+      "firefox"
       "spotifast"
       "zapfast"
       "utm"
       "serein"
       "zed"
+      "FanBar"
+      "roblox"
     ];
 
     brews = [
@@ -37,9 +39,15 @@
       #"ghidra"
     ];
 
-    taps = map (name: { inherit name; trusted = true; }) [
-      "crmne/tap"
-      "ViceVerse-cz/homebrew-serein"
-    ];
+    taps =
+      map
+        (name: {
+          inherit name;
+          trusted = true;
+        })
+        [
+          "crmne/tap"
+          "ViceVerse-cz/homebrew-serein"
+        ];
   };
 }
