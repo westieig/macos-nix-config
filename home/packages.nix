@@ -14,6 +14,8 @@
     cmake
     python3
     uv
+    nil
+    nixd
 
     # Media and metadata
     exiftool

@@ -35,19 +35,14 @@
     brews = [
       "mole"
       "opencode"
+      "ollama"
       #"rustup"
       #"ghidra"
     ];
 
-    taps =
-      map
-        (name: {
-          inherit name;
-          trusted = true;
-        })
-        [
-          "crmne/tap"
-          "ViceVerse-cz/homebrew-serein"
-        ];
+    taps = map (name: { inherit name; trusted = true; }) [
+      "crmne/tap"
+      "ViceVerse-cz/homebrew-serein"
+    ];
   };
 }

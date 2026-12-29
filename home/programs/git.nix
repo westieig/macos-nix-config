@@ -16,7 +16,7 @@
 
       init.defaultBranch = "main";
 
-      core.editor = "nvim";
+      core.editor = "zed";
 
       pull.rebase = true;
 
