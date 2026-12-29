@@ -1,15 +1,25 @@
 { config, ... }:
+
 {
-  programs.zsh = {
+  programs.fish = {
     enable = true;
-    enableCompletion = true;
-    autosuggestion.enable = true;
-    syntaxHighlighting.enable = true;
-    autocd = true;
 
     shellAliases = {
       la = "eza -la";
       nixcfg = "just --justfile ${config.home.homeDirectory}/.config/nix/Justfile";
+    };
+
+    interactiveShellInit = ''
+      set -g fish_greeting
+    '';
+
+    functions = {
+      fish_prompt = ''
+        set_color $fish_color_cwd
+        echo -n (prompt_pwd)
+        set_color normal
+        echo -n ' > '
+      '';
     };
   };
 

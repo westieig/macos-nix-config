@@ -1,6 +1,16 @@
-{ self, ... }:
+{ self, pkgs, ... }:
 {
   networking.hostName = "MacBook";
+
+  programs.fish.enable = true;
+  environment.shells = [ pkgs.fish ];
+
+  users.knownUsers = [ "westie" ];
+    users.users.westie = {
+      uid = 501; # confirm with: id -u westie
+      home = "/Users/westie";
+      shell = pkgs.fish;
+    };
 
   security.pam.services.sudo_local.touchIdAuth = true;
 
