@@ -50,7 +50,7 @@ Full Disk Access is per terminal app; grant it to each terminal you run `nixcfg 
 | `just brew-upgrade` | Upgrade Homebrew formulae and casks |
 | `just clean` | Garbage collect and clean Homebrew |
 
-`nixcfg` is a zsh alias for `just --justfile ~/.config/nix/Justfile`, so `nixcfg switch` works from any directory.
+`nixcfg` is a shell alias for `just --justfile ~/.config/nix/Justfile`, so `nixcfg switch` works from any directory.
 
 ### `just clean`
 
@@ -64,5 +64,5 @@ Full Disk Access is per terminal app; grant it to each terminal you run `nixcfg 
 - **Homebrew `cleanup = "zap"`**: activation removes Homebrew formulae and casks not listed in `darwin/homebrew.nix`.
 - **Homebrew upgrades are manual**: `onActivation.autoUpdate` and `upgrade` are off; use `just brew-upgrade`.
 - **Homebrew is pinned by nix-homebrew**: Homebrew code lives in the Nix store and is migrated/set up by nix-homebrew (`autoMigrate = true`); casks and brews stay in `darwin/homebrew.nix`.
-- **Gatekeeper quarantine is off**: `LaunchServices.LSQuarantine = false` weakens Gatekeeper; remove it for default protection.
+- **Gatekeeper quarantine is off**: `LaunchServices.LSQuarantine = false`
 - **Nix** is managed by the Determinate installer (`nix.enable = false`).

@@ -15,9 +15,7 @@
 
     functions = {
       fish_prompt = ''
-        set_color $fish_color_cwd
         echo -n (prompt_pwd)
-        set_color normal
         echo -n ' > '
       '';
     };
@@ -26,7 +24,6 @@
   programs = {
     fzf.enable = true;
     eza.enable = true;
-    bat.enable = true;
     zoxide.enable = true;
   };
 }

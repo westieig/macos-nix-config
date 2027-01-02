@@ -29,12 +29,18 @@
       "serein"
       "zed"
       "FanBar"
+      "opencode-desktop"
+
+      # Gaming
       "roblox"
+      "prismlauncher"
+
+      "storyforge"
+      "dotnet-runtime"
     ];
 
     brews = [
       "mole"
-      "opencode"
       "ollama"
       #"rustup"
       #"ghidra"
@@ -43,6 +49,7 @@
     taps = map (name: { inherit name; trusted = true; }) [
       "crmne/tap"
       "ViceVerse-cz/homebrew-serein"
+      "lovelesscodes/tap"
     ];
   };
 }

@@ -9,6 +9,7 @@
     fd
     ripgrep
     tree
+    bat
 
     # Languages and toolchains
     cmake
@@ -20,5 +21,8 @@
     # Media and metadata
     exiftool
     ffmpeg
+
+    # Apps
+    qbittorrent
   ];
 }
